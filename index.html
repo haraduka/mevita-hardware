@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <!-- TODO change title -->
+    <title>
+      MEVITA: Open-Source Bipedal Robot Assembled from E-Commerce Components via Sheet Metal Welding
+    </title>
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm" crossorigin="anonymous">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.7.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link rel="stylesheet" href="assets/css/main.css">
+
+    <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-1XJ0NHR591"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'G-1XJ0NHR591');
+    </script>
+
+    <link rel="canonical" href="https://haraduka.github.io/mevita-hardware">
+    <meta property="og:url"           content="https://haraduka.github.io/mevita-hardware" />
+    <meta property="og:type"          content="article" />
+    <meta property="og:title"         content="
+      MEVITA: Open-Source Bipedal Robot Assembled from E-Commerce Components via Sheet Metal Welding
+    " />
+    <meta property="og:description"   content="
+      MEVITA: Open-Source Bipedal Robot Assembled from E-Commerce Components via Sheet Metal Welding; Humanoids 2025; Kento Kawaharazuka.
+    " />
+    <meta property="og:image" content="https://haraduka.github.io/mevita-hardware/assets/img/banner.png" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <div class="row">
+        <div class="col-lg-8 offset-lg-2 col-md-12">
+
+          <div class="text-center">
+            <h1 class="mt-5">MEVITA: Open-Source Bipedal Robot<b></b></h1>
+            <h2 class="mt-3"><b>Assembled from E-Commerce Components via Sheet Metal Welding</b></h2>
+            <h4 class="mt-4 conf"><b>Humanoids 2025</b></h4>
+            <ul class="list-inline mt-4">
+              <li class="list-inline-item"><a href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a>*</li>
+              <li class="list-inline-item ml-4">Shogo Sawaguchi*</li>
+              <li class="list-inline-item ml-4">Ayumu Iwata</li>
+              <li class="list-inline-item ml-4"><a href="https://keitayoneda.github.io" target="_blank">Keita Yoneda</a></li>
+              <li class="list-inline-item ml-4">Temma Suzuki</li>
+              <li class="list-inline-item ml-4">Kei Okada</li>
+              <li class="mt-2">
+                JSK Robotics Laboratory, The University of Tokyo, Japan
+              </li>
+              <li class="mt-2">
+                * Equal Contribution
+              </li>
+            </ul>
+            <ul class="list-inline mt-4">
+              <!-- Arxiv Link -->
+              <li class="list-inline-item">
+                <a href="TODO" target="_blank" class="btn btn-dark rounded-button">
+                  <img class="button-icon" src="assets/css/arxiv-logomark-small@2x.png" alt="arXiv" style="width: 20px; height: 20px; margin-right: 5px;"> arXiv
+                </a>
+              </li>
+              <!-- PDF Link -->
+              <!--
+              <li class="list-inline-item">
+                <a href="TODO" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-file-pdf button-icon"></i> Paper
+                </a>
+              </li>
+              -->
+              <!-- Video Link -->
+              <li class="list-inline-item">
+                <a href="TODO" target="_blank" class="btn btn-dark rounded-button">
+                  <i class="bi-youtube button-icon"></i> Video
+                </a>
+              </li>
+              <!-- GitHub Code Link -->
+              <li class="list-inline-item">
+                <a href="TODO" target="_blank" class="btn btn-dark rounded-pill rounded-button">
+                  <i class="bi bi-github"></i> Source Code
+                </a>
+              </li>
+            </ul>
+          </div>
+
+          <div class="row mt-4">
+            <div class="col-lg-10 offset-lg-1">
+              <p>
+    Various bipedal robots have been developed to date, and in recent years, there has been a growing trend toward releasing these robots as open-source platforms.
+    This shift is fostering an environment in which anyone can freely develop bipedal robots and share their knowledge, rather than relying solely on commercial products.
+    However, most existing open-source bipedal robots are designed to be fabricated using 3D printers, which limits their scalability in size and often results in fragile structures.
+    On the other hand, some metal-based bipedal robots have been developed, but they typically involve a large number of components, making assembly difficult, and in some cases, the parts themselves are not readily available through e-commerce platforms.
+    To address these issues, we developed MEVITA, an open-source bipedal robot that can be built entirely from components available via e-commerce.
+    Aiming for the minimal viable configuration for a bipedal robot, we utilized sheet metal welding to integrate complex geometries into single parts, thereby significantly reducing the number of components and enabling easy assembly for anyone.
+    Through reinforcement learning in simulation and Sim-to-Real transfer, we demonstrated robust walking behaviors across various environments, confirming the effectiveness of our approach.
+    All hardware, software, and training environments can be obtained from <a href="https://github.com/haraduka/mevita" target="_blank">github.com/haraduka/mevita</a>.
+              </p>
+            </div>
+          </div>
+
+          <div align="center" class="row mt-4 mb-4">
+            <div class="col-lg-6 offset-lg-3">
+              <img src="assets/img/mevita.png" class="img-fluid">
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Design of MEVITA</h4>
+            <p>
+Design overview of MEVITA: excluding mirrored parts, the robot consists of 18 unique metal components, four of which are fabricated using sheet metal welding to achieve complex and large geometries as single integrated parts.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/mevita-design.png" class="img-fluid">
+              </div>
+            </div>
+            <p>
+All metal components used in MEVITA.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevita-parts.png" class="img-fluid">
+              </div>
+            </div>
+            <p>
+Details of sheet metal welding for the Base-Link, Hip1-Link, and Hip2-Link. The welded sections are highlighted in red.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-6 offset-lg-3">
+                <img src="assets/img/mevita-welding.png" class="img-fluid">
+              </div>
+            </div>
+<p>
+Comparison between existing bipedal robots and MEVITA
+</p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-12">
+                <img src="assets/img/mevita-comparison.png" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Circuit Configuration of MEVITA</h4>
+            <p>
+Circuit configuration of MEVITA: servo motors are connected to the PC via two CAN-USB interfaces, and the system is equipped with a wireless emergency stop, power relay, diode, and LiDAR/IMU.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevita-circuit.png" class="img-fluid">
+              </div>
+            </div>
+            <p>
+The actual circuit layout inside MEVITA's Base-Link.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/actual-circuit.png" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Control Architecture of MEVITA</h4>
+            <p>
+Control system of MEVITA: policies trained in IsaacGym are verified in MuJoCo and deployed to the actual hardware using common Python scripts.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-8 offset-lg-2">
+                <img src="assets/img/mevita-control.png" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Basic Experiments</h4>
+            <p>
+Comparison of the tracking performance to the target commands when applying the trained policy to both MuJoCo simulation and the actual robot.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/sim-act-compressed.gif" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4>Real-World Experiments</h4>
+            <p>
+Walking experiments in various environments: uneven indoor terrain, grassy field, dirt surface, concrete tiles, and a gentle slope.
+            </p>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-1-compressed.gif" class="img-fluid">
+              </div>
+            </div>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-2-compressed.gif" class="img-fluid">
+              </div>
+            </div>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-3-compressed.gif" class="img-fluid">
+              </div>
+            </div>
+            <div align="center" class="row mt-4 mb-4">
+              <div class="col-lg-10 offset-lg-1">
+                <img src="assets/img/exp-4-compressed.gif" class="img-fluid">
+              </div>
+            </div>
+          </div>
+
+          <!-- bibtex -->
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1">
+            <h4 id="bibtex">Bibtex</h4>
+            <pre>
+@inproceedings{kawaharazuka2025mevita,
+  author={K. Kawaharazuka and S. Sawaguchi and A. Iwata and K. Yoneda and T. Suzuki and K. Okada},
+  title={{MEVITA: Open-Source Bipedal Robot Assembled from E-Commerce Components via Sheet Metal Welding}},
+  booktitle={2025 IEEE-RAS International Conference on Humanoid Robots},
+  year=2025,
+}
+            </pre>
+          </div>
+
+          <!-- contact -->
+          <div class="col-lg-10 offset-lg-1"><hr class="mt-4 mb-4"></div>
+          <div class="col-lg-10 offset-lg-1 mb-5">
+            <h4 id="contact">Contact</h4>
+            <p>
+            If you have any questions, please feel free to contact
+            <a href="https://haraduka.github.io" target="_blank">Kento Kawaharazuka</a>.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
